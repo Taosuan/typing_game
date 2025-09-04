@@ -1,0 +1,19 @@
+@charset "utf-8";
+
+body{
+  padding-top: 40px;
+  font-family:'Courier New', Courier, monospace;
+  text-align: center;
+}
+
+h1{
+  font-size: 48px;
+  margin: 0;
+  padding: 0 24px 24px 24px;
+}
+
+#message {
+  margin-top: 80px;
+  font-size: 20px;
+  letter-spacing: .1em;
+}
